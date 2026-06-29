@@ -1,5 +1,10 @@
 ## Hi there 👋
 
+I'm Vinh,
+
+- 💬 Ask me about Web (pentest|dev|tools); Incident Response;... anything
+- 📫 How to reach me: [t.me/vinhjaxt](https://t.me/vinhjaxt)
+- 😄 Pronouns: vinh j a x t (not jack or jax)
 <!--
 **vinhjaxte/vinhjaxte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
